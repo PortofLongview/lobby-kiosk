@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="Lobby">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css?v=63047699f7">
+<link rel="stylesheet" href="styles.css?v=bf101a1604">
 <title>Port of Longview Lobby</title>
 </head>
 <body data-state="boot" class="not-ready">
@@ -48,12 +48,18 @@
   <div class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
   <div class="stack">
     <h1 class="display" id="call-title" aria-live="polite">Connecting you now…</h1>
-    <p class="lede">Say who you’re here to see, or what brings you in.</p>
+    <p class="lede" id="call-lede" aria-live="polite">Say who you’re here to see, or what brings you in.</p>
   </div>
+  <div class="call-actions">
+  <button id="call-front-desk" class="front-desk" type="button">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <span class="front-desk-text"><small>No answer?</small>FRONT DESK</span>
+  </button>
   <button id="end-call" class="end-call" type="button">
     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
     <span>END CALL</span>
   </button>
+  </div>
 </main>
 
 <!-- 3 · Ended -->
@@ -61,8 +67,12 @@
   <div class="check" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
   <div class="stack">
     <h1 class="display">Thanks. Have a seat.</h1>
-    <p class="lede">Someone will be right out to meet you.</p>
+    <p class="lede">If you reached someone, they’ll be right out to meet you.</p>
   </div>
+  <button id="ended-front-desk" class="front-desk" type="button">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <span class="front-desk-text"><small>Didn’t reach anyone?</small>FRONT DESK</span>
+  </button>
   <button id="ended-return" class="link-button" type="button">Returning to the start in 10 seconds</button>
 </main>
 
@@ -137,6 +147,6 @@
   <span class="when-call" id="call-note">The call ends on its own after 10 minutes.</span>
 </footer>
 
-<script src="app.js?v=6de916b330"></script>
+<script src="app.js?v=49f1ec1659"></script>
 </body>
 </html>
